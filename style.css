@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "garamond", serif;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden; /* allow vertical scroll */
+}
+
+body {
+  background: #001e4d;
+  background-image: url("wp13897369.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.app {
+  background-color: #fff;
+  width: 90%;
+  max-width: 600px;
+  margin: 100px auto 0;
+  border-radius: 10px;
+  padding: 30px;
+}
+.app h1 {
+  font-weight: 25px;
+  color: #001e4d;
+  font-weight: 600;
+  border-bottom: 1px solid #333;
+  padding-bottom: 30px;
+}
+.quiz {
+  padding: 20px 0;
+}
+.quiz h2 {
+  font-size: 18px;
+  color: #001e4d;
+  font-weight: 600;
+}
+.option {
+  background-color: #fff;
+  font-size: 16px;
+  color: #222;
+  font-weight: 700;
+  width: 100%;
+  border: 1px solid #222;
+  padding: 10px;
+  margin: 10px 0;
+  text-align: left;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.option:hover {
+  background-color: #222;
+  color: #fff;
+}
+#next {
+  background-color: #001e4d;
+  color: #fff;
+  font-weight: 500;
+  width: 160px;
+  padding: 10px;
+  border: 0;
+  margin: 20px auto 0;
+  border-radius: 4px;
+  cursor: pointer;
+  display: block;
+  display: none;
+}
+/* show green/red via classes (better than inline styles) */
+.correct {
+  background-color: #2ecc71 !important; /* green */
+  color: #fff !important;
+  border-color: #27ae60 !important;
+}
+.wrong {
+  background-color: #e74c3c !important; /* red */
+  color: #fff !important;
+  border-color: #c0392b !important;
+}
+
+/* avoid hover styling when button is disabled */
+.option:disabled:hover {
+  background-color: initial;
+  color: initial;
+}
+
+/* disabled cursor */
+.option:disabled {
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+.app h1 {
+  font-size: 1.5rem; /* scales better */
+}
+.quiz h2 {
+  font-size: 1.2rem;
+}
+.option {
+  font-size: 1rem;
+  padding: 12px;
+}
+@media (max-width: 768px) {
+  .app {
+    margin: 50px auto 0;
+    padding: 20px;
+  }
+  .app h1 {
+    font-size: 1.3rem;
+  }
+  .quiz h2 {
+    font-size: 1rem;
+  }
+  #next {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    margin: 20px auto;
+    padding: 15px;
+  }
+  .app h1 {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+  .quiz h2 {
+    font-size: 0.95rem;
+  }
+  .option {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
